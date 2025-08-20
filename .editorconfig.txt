@@ -1,0 +1,4 @@
+[*.cs]
+csharp_wrap_chained_method_calls = true
+csharp_preserve_single_line_statements = false
+csharp_preserve_single_line_blocks = false
